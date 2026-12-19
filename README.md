@@ -7,12 +7,12 @@
 
 <div align="center">
 
-<a href="https://devportfolio-livid-three.vercel.app/"><img src="./assets/link-portfolio.svg" width="15%" alt="Portfolio" /></a>
-<a href="https://github.com/Parik-2006"><img src="./assets/link-github.svg" width="15%" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/parikshithbb"><img src="./assets/link-linkedin.svg" width="15%" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/parik_2006/"><img src="./assets/link-leetcode.svg" width="15%" alt="LeetCode" /></a>
-<a href="mailto:raptorparik2006@gmail.com"><img src="./assets/link-email.svg" width="15%" alt="Email" /></a>
-<a href="https://instagram.com/parik_2006"><img src="./assets/link-instagram.svg" width="15%" alt="Instagram" /></a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://devportfolio-livid-three.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Parik-2006)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parikshithbb)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/parik_2006/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raptorparik2006@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/parik_2006)
 
 </div>
 
