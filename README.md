@@ -2,14 +2,26 @@
 
 **Built with 🔥 and ❤️**
 
-<img src="./assets/hero.svg" width="100%" alt="Parikshith B Bilchode — Systems thinker, security builder. CSE lateral-entry student, RVCE batch 2028, Bengaluru." />
+<a href="https://devportfolio-livid-three.vercel.app/"><img src="./assets/hero.svg" width="100%" alt="Parikshith B Bilchode, systems thinker and security builder. CSE lateral-entry student, RVCE batch 2028, Bengaluru." /></a>
+
+<br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://devportfolio-livid-three.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Parik-2006)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parikshithbb)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0zIDloNHYxMkgzek01IDIuNWEyLjQgMi40IDAgMSAxIDAgNC44IDIuNCAyLjQgMCAwIDEgMC00Ljh6TTEwIDloNHYyYzEtMyA3LTMuNTAwIDcgM3Y3aC00di02YzAtMy0zLTIuNTAwLTMgMHY2aC00eiIvPjwvc3ZnPg==)](https://www.linkedin.com/in/parikshithbb)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/parik_2006/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:raptorparik2006@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E1306C?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/parik_2006)
+
+<details>
+<summary><b>▶ Run whoami</b></summary>
+<br/>
+
+**Building:** GUARDIAN-OTA, secure over-the-air updates for vehicles<br/>
+**Into:** cryptography, systems, security and embedded<br/>
+**Looking for:** software, systems and security internships
+
+</details>
 
 **[Projects](#projects) · [Stack](#stack) · [Contributions](#contributions) · [Open to](#open-to)**
 
