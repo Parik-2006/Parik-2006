@@ -1,7 +1,5 @@
 <div align="center">
 
-**Built with 🔥 and ❤️**
-
 <a href="https://devportfolio-livid-three.vercel.app/"><img src="./assets/hero.svg" width="100%" alt="Parikshith B Bilchode, systems thinker and security builder. CSE lateral-entry student, RVCE batch 2028, Bengaluru." /></a>
 
 <br/>
@@ -23,21 +21,9 @@
 
 </details>
 
-**[Projects](#projects) · [Stack](#stack) · [Contributions](#contributions) · [Open to](#open-to)**
+**[Stack](#stack) · [Contributions](#contributions) · [Open to](#open-to)**
 
 </div>
-
-## Projects
-
-| Project | What it does | Status |
-|---|---|---|
-| [**ShamirSecurity**](https://github.com/Parik-2006/shamirsecurity) | Threshold secret sharing with finite fields and Lagrange interpolation | Live |
-| [**OS Scheduling Engine**](https://github.com/Parik-2006/OS-EL-3-SEM) | Weighted CPU scheduling for fairness and less starvation | Live |
-| [**MaliciousBot**](https://github.com/Parik-2006/DSA-EL-) | Random Forest URL classifier: benign, phishing, malware, defacement | Live |
-| [**AI Project Manager**](https://github.com/Parik-2006/DAA-EL) | Task ordering, team assignment and Gemini-assisted sprint planning | Live |
-| [**Diploma Security Project**](https://github.com/Parik-2006/diploma-project) | Malicious URL detection with confidence scores and history | Complete |
-| [**GUARDIAN-OTA**](https://github.com/Parik-2006/GUARDIAN-OTA) | Verified vehicle OTA updates with rollback safety and 3D monitoring | Building |
-| [**BIOSAFETY_EL**](https://github.com/Parik-2006/BIOSAFETY_EL) | UV-C safety with PIR detection, door interlocks and emergency stop | Lab project |
 
 ## Stack
 
@@ -55,6 +41,6 @@
 
 <img src="./assets/one_last_bug.jpg" width="65%" alt="Meme: an ape at a computer. Just one last bug... My face when the ESP32 finally connects." />
 
-![Profile views](https://komarev.com/ghpvc/?username=Parik-2006)
+**Built with 🔥 and ❤️** &nbsp; ![Profile views](https://komarev.com/ghpvc/?username=Parik-2006)
 
 </div>
