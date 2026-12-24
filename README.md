@@ -41,6 +41,8 @@
 
 <img src="./assets/one_last_bug.jpg" width="65%" alt="Meme: an ape at a computer. Just one last bug... My face when the ESP32 finally connects." />
 
-**Built with 🔥 and ❤️** &nbsp; ![Profile views](https://komarev.com/ghpvc/?username=Parik-2006)
+<br/><br/>
+
+**Built with 🔥 and ❤️** &nbsp;&nbsp; <img src="https://komarev.com/ghpvc/?username=Parik-2006" align="middle" alt="Profile views" />
 
 </div>
