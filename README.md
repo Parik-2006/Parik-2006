@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://devportfolio-livid-three.vercel.app/"><img src="./assets/hero.svg" width="100%" alt="Parikshith B Bilchode, systems thinker and security builder. CSE lateral-entry student, RVCE batch 2028, Bengaluru." /></a>
+<a href="https://devportfolio-livid-three.vercel.app/"><img src="./assets/hero-cream.svg" width="100%" alt="Parikshith B Bilchode, systems thinker and security builder. CSE lateral-entry student, RVCE batch 2028, Bengaluru." /></a>
 
 <br/>
 
